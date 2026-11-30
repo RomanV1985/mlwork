@@ -229,4 +229,10 @@ __marimo__/
 /.idea/modules.xml
 /.idea/codeStyles/Project.xml
 /.idea/vcs.xml
-/docs/
+data/
+*.sqlite
+*.db
+*.sqlite-wal
+*.sqlite-shm
+/docs/PLAN.md
+/docs/TZ.md
